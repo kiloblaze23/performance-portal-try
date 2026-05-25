@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>My First Website</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<div class="page-grid">
+			<header>
+				<div class="header-container">
+					<h1 class="logo">
+					<a href="index.html">Company Portal</a>
+					</h1>
+					<nav>
+						<ul>
+							<li>
+								
+<div class="login-theme-toggle">
+  <span id="theme-label">Dark Mode</span>
+  <label class="theme-switch">
+    <input type="checkbox" id="theme-toggle" />
+    <span class="slider"></span>
+  </label>
+</div>
+
+							</li>
+						</ul>
+					</nav>
+
+				</div>
+			</header>
+
+			<main class="login-page">
+				<section class="login-card">
+					<h2>Employee Login</h2>
+					<form>
+						<div class="form-group">
+							<label for="email">Email</label>
+							<input type="email" id="email" required />
+						</div>
+						
+						<div class="form-group">
+							<label for="password">Password</label>
+							<input type="password" id="password" required />
+						</div>
+
+						<!-- Fake login for now -->
+						<center>
+							<button type="button" class="login-btn" id="login-btn">
+								Login
+							</button>
+						</center>
+					</form>
+				</section>
+			</main>
+			<footer>
+					&copy; 2026 Piamonte
+			</footer>
+		</div>
+
+		
+		<script src="js/data.js"></script>
+		<script type="module" src="js/auth.js"></script>
+		<script src="js/ui.js"></script>
+		<script src="js/theme.js"></script>
+		
+
+	</body>
+</html>
